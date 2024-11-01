@@ -1,3 +1,5 @@
+# rishu-app ERD
+
 ```mermaid
 erDiagram
   syllabus {
@@ -18,7 +20,6 @@ erDiagram
     TextField explanation "説明"
     URLField url "シラバスのURL"
     PositiveSmallIntegerField year "開講年度"
-    PositiveSmallIntegerField semester "開講学期"
   }
 
   subject_distinguished{
@@ -50,6 +51,12 @@ erDiagram
     CharField lecture_room_infomation "講義室情報"
   }
   syllabus ||--|| lecture_room_information : ""
+
+  semester{
+    AutoField id PK "ID"
+    PositiveSmallIntegerField semester "開講学期"
+  }
+  syllabus ||--|{ semester : ""
 
   course_registration_statuses{
     AutoField id PK "ID"
