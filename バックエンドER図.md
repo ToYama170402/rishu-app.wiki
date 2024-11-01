@@ -1,5 +1,3 @@
-# rishu-app ERD
-
 ```mermaid
 erDiagram
   syllabus {
