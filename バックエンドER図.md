@@ -12,7 +12,7 @@ erDiagram
     PositiveSmallIntegerField number_of_credit "単位数"
     CharField class_format "授業形態"
     CharField lectures_form "講義形態"
-    CharField class_to_a_maximum_of_60_credit "60単位上限"
+    BooleanField class_to_a_maximum_of_60_credit "60単位上限"
     CharField note "備考"
     TextField explanation "説明"
     URLField url "シラバスのURL"
