@@ -68,4 +68,4 @@ erDiagram
   syllabus ||--|| course_registration_statuses : ""
 ```
 
-データ型はDjangoのモデルのフィールドの型の名前を使用。Anyってなっているところは不明なので実際のデータで確認。
+データ型はDjangoのモデルのフィールドの型の名前を使用。
