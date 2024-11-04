@@ -73,7 +73,7 @@ erDiagram
     PositiveSmallIntegerField registered "登録者数"
     DateTimeField add_date_time "追加時刻"
   }
-  syllabus ||--|| course_registration_adjustment_statuses ""
+  syllabus ||--|| course_registration_adjustment_statuses : ""
 ```
 
 データ型はDjangoのモデルのフィールドの型の名前を使用。
