@@ -12,7 +12,8 @@ erDiagram
     PositiveSmallIntegerField number_of_credit "単位数"
     CharField class_format "授業形態"
     CharField lectures_form "講義形態"
-    BooleanField class_to_a_maximum_of_60_credit "60単位上限"
+    Any class_to_a_maximum_of_60_credit "60単位上限"
+    Any open_acount "開放科目"
     CharField note "備考"
     TextField explanation "説明"
     URLField url "シラバスのURL"
@@ -66,6 +67,13 @@ erDiagram
     DateTimeField add_date_time "追加時刻"
   }
   syllabus ||--|| course_registration_statuses : ""
+
+  course_registration_adjustment_statuses{
+    AutoFField id PK "ID"
+    PositiveSmallIntegerField registered "登録者数"
+    DateTimeField add_date_time "追加時刻"
+  }
+  syllabus ||--|| course_registration_adjustment_statuses
 ```
 
 データ型はDjangoのモデルのフィールドの型の名前を使用。
